@@ -1,5 +1,10 @@
 # Skills Needed for this Project
-
+Pack development isn't terribly complicated, but there are different tools used by different people. It's important to be comfortable with the following tools/skills if you want to help.
+* MultiMC (Twitch is garbage but we might switch to the Curse Launcher when it returns)
+* Basic Programming (you don't need to know how to create mods or anything, but it helps to understand the scripts we use to build the projects and configure the mod pack)
+   * PowerShell (Build scripts)
+   * JavaScript (Mod pack configuration such as recipe edits)
+* Mod Configuration (Mod config files follow a pretty standard format so changing them is pretty easy, at least the ones that are documented well)
 # Development Environment Setup
 Follow these instructions if you wish to do development on the Mod Snack series.
 
