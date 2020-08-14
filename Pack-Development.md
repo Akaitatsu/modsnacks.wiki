@@ -15,7 +15,7 @@ Follow these instructions if you wish to do development on the Mod Snack series.
    1. Chose **Vanilla**
    1. Choose version **1.15.2**
    1. You can use any group you like, or none (I use _Mod Snacks Testing_)
-   1. After the instance is created, install Forge version **31.2.30**.
+   1. After the instance is created, install Forge version **31.2.31**.
 1. Clone the _modsnacks_ repo to to the root workspace (D:\modsnacks)
 1. Run `\modsnacks\build\Install-Instances.ps1`
 # Adding Mods to a Pack
