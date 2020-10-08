@@ -25,6 +25,7 @@ This is the process for adding mods to the various packs
 ```json
 {
     "name": "AI Improvements",
+    "modid": "adfinders",
     "filenamePattern": "AI-Improvements-1.15.2-%ver%",
     "currentVersion": "0.3.0"
 }
