@@ -21,7 +21,7 @@ Follow these instructions if you wish to do development on the Mod Snack series.
 # Adding Mods to a Pack
 This is the process for adding mods to the various packs
 1. Download the mod to your modcache directory
-1. Add an entry for the mod in the appropriate section of the \modsnacks\packdata\instances.json file (example below)
+1. Add an entry for the mod in the appropriate section of the \modsnacks\packdata\instances.json file (example below, see [[instances.json]] for more details)
 ```json
 {
     "name": "AI Improvements",
