@@ -16,5 +16,8 @@ Mod Snacks come in three "flavors" to allow players with different levels of PC 
 * _Gut Wagon Mod Snack_ is the monster and will need a PC with at least 12 GB of RAM and a decent CPU to handle the Java garbage collection. The memory will be configured to use **8 GB** by default but some heavy users may need to increase this. Mod Snack developers will want to go to 10 GB for this one when running data dumps with _Tell Me_ or _CraftDumper_.
 # Easy to Maintain
 Developers shouldn't have a hard time working on Mod Snacks. So let's keep things as simple as possible, and automate where it isn't possible.
+* Document changes and additions so we can come back later and understand why something was done.
+  * Use detailed comments in the code when it isn't self-explanatory. Focus on _why_ the code is doing what it does; source control will keep track of what code changed and where the changes are, who changed it, and when it was changed.
+  * If a process changes, whether it be automated or manual, update the documentation in the wiki.
 * Only maintain configuration files in the project that have non-default settings. Use default settings unless they make the game less fun to play.
 * Maintain configuration as data when it reduces the amount of stuff that needs to be maintained.
