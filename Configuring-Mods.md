@@ -8,6 +8,22 @@ When adding a new mod, you must decide if the default configuration is sufficien
 1. Test one of the instances that includes the mod (usually start by testing in the smallest instance that the mod is part of)
 If the mod has a bunch of configuration files or settings that would be easier to maintain as data and have the configurations generated, then look into Dynamic Configuration on the [[instances.json]] page. This is going to require some coding as well, but could well be worth the effort.
 # OpenLoader Configuration
-Files to be used with OpenLoader go in the appropriate location under `D:\modsnacks\packdata\openloader`. Data packs go in the `data` folder and resource packs go in the `resources` folder, just like standard OpenLoader files. The difference is in how the data and resource packs are copied to the Mod Snack instances. (Note: we don't have any reource packs yet, so this is not discussed in the documentation.) Since we don't want configuration for things that don't apply to an instance being copied to that instance, we use a folder structure to help the instance installer know which files to copy for each instance.
+Files to be used with OpenLoader go in the appropriate location under `D:\modsnacks\packdata\openloader`. Data packs go in the `data` folder and resource packs go in the `resources` folder, just like standard OpenLoader files. The difference is in how the data and resource packs are copied to the Mod Snack instances. (Note: we don't have any reource packs yet, so this is not discussed here yet.) Since we don't want configuration for things that don't apply to an instance being copied to that instance, we use a folder structure to help the instance installer know which files to copy for each instance.
 
-Data packs will first be organized by the mod that does the work, usually the block or machine that the recipes are used on. For example, crafting table recipes will go under **minecraft** and recipes for the wood cutter in Druidcraft would go under **druidcraft**. These folders will go directly under `D:\modsnacks\packdata\openloader\data`.
+Data packs will first be organized by the mod ID of the mod that does the work, usually the block or machine that the recipes are used on. For example, crafting table recipes will go under **minecraft** and recipes for the wood cutter in Druidcraft would go under **druidcraft**. These folders will go directly under `D:\modsnacks\packdata\openloader\data`.
+
+The next part of the structure is a folder the mod ID of the inputs and outputs of the recipes. Many times there will be more than one mod involved. In these cases, narrow it down to one that is a member of the largest Mod Snack of all the mods in questions. Unless all the items used in the recipe are from vanilla Minecraft, Minecraft can be ignored and one of the other mod IDs should be used instead.
+
+Under the second mod folder will usually be a `recipes` folder and in this folder will be a folder for each machine which will contain the recipes.
+
+Using this structure allows the instance installer to collect the configurations that apply to the current instance, but not any of the bigger instances. This prevents any unnecessary errors in the mods (and potential crashes) and still allows us to control which mods go in each instance just by editing the `instances.json` file. There is no need to move around a bunch of files if we rearrange the mods a little bit.
+#### Example
+Druidcraft adds a wood cutter and Decorative Blocks adds different types of wood-based blocks. We want too add woodcutting recipes so we can produce the Decorative Blocks items from the Druidcraft machine. Here is the folder structure where all the recipes for making Decorative Blocks beams, palisades, etc. from Minecraft wood types.
+* `D:\modsnacks\packdata\openloader\data`
+  * `druidcraft`
+    * `decorative_blocks`
+      * `recipes`
+        * `woodcutting`
+          * `acacia_beam.json`
+          * `acacia_palisade.json`
+          * `etc.`
