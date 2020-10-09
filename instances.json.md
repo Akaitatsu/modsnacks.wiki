@@ -11,5 +11,16 @@ The instance settings are pretty simple: a full name (**name**), short name (**s
     }
 ```
 # Mod List
+This is the list of mods for each instance. Remember that each successive instance includes the mods from the previous.
 ## Mod Properties
+All mods must include the full name (**name**), Mod ID (**modid**), the filename pattern (**filenamePattern**), and current version used in the mod snacks (**currentVersion**). Some mods have some dynamic configuration properties which are described farther down this page.
+### Example
+```json
+{
+    "name": "Druidcraft",
+    "modid": "druidcraft",
+    "filenamePattern": "Druidcraft-1.15-%ver%",
+    "currentVersion": "0.4.31"
+}
+```
 ## Dynamic Configuration
