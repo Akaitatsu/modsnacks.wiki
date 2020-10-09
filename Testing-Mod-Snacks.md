@@ -1,0 +1,1 @@
+This page will be filled out more as testing procedures are defined and plans created to automate them. For now, try to make sure that [[Mod Snacks Standards]] are followed. Expect to respond to questions and justify your decisions if you submit a pull request.
