@@ -8,9 +8,18 @@ When adding a new mod, you must decide if the default configuration is sufficien
 1. Test one of the instances that includes the mod (usually start by testing in the smallest instance that the mod is part of)
 If the mod has a bunch of configuration files or settings that would be easier to maintain as data and have the configurations generated, then look into Dynamic Configuration on the [[instances.json]] page. This is going to require some coding as well, but could well be worth the effort.
 # OpenLoader Configuration
-**_Note: This is still in development and subject to change_**
+OpenLoader files can be generated from pack data or created as static files.
+## Dynamic Recipe Generation
+Dynamic generation allows for multiple files of similar recipes to be created as they are needed with a minimum of maintenance. Only the minimum recipe is maintained in the configuration file, along with the recipe template. The generator plugs in the non-default values and generates the configuration file at installation time. This makes it easier to fix bugs in the template and is simpler for adding recipes when they are needed.
 
-Files to be used with OpenLoader go in the appropriate location under `D:\modsnacks\packdata\openloader`. Data packs go in the `data` folder and resource packs go in the `resources` folder, just like standard OpenLoader files. The difference is in how the data and resource packs are copied to the Mod Snack instances. (Note: we don't have any reource packs yet, so this is not discussed here yet.) Since we don't want configuration for things that don't apply to an instance being copied to that instance, we use a folder structure to help the instance installer know which files to copy for each instance.
+### Currently Supported Recipe Patterns
+* Create plant-crushing recipes
+* Druidcraft woodcutting recipes
+
+# Static Configuration Files
+Static configuration files are good for individual recipes here and there that don't follow a pattern. If more recipes are added and start to follow a pattern, consider creating dynamic configuration for them.
+
+Files to be used with OpenLoader go in the appropriate location under `D:\modsnacks\packdata\openloader`. Data packs go in the `data` folder and resource packs go in the `resources` folder, just like standard OpenLoader files. The difference is in how the data and resource packs are copied to the Mod Snack instances. (Note: we don't have any resource packs yet, so this is not discussed here yet.) Since we don't want configuration for things that don't apply to an instance being copied to that instance, we use a folder structure to help the instance installer know which files to copy for each instance.
 
 Data packs will first be organized by the mod ID of the mod that does the work, usually the block or machine that the recipes are used on. For example, crafting table recipes will go under **minecraft** and recipes for the wood cutter in Druidcraft would go under **druidcraft**. These folders will go directly under `D:\modsnacks\packdata\openloader\data`.
 
